@@ -1,3 +1,4 @@
-- Adding support for other Languages (Julia, JavaScript, etc)  
+- Adding support for other Languages (Julia, Lua, etc)  
 - Viewing dataframes  
+- Intellisense from Jupyter  
 - And more  
