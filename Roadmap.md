@@ -1,3 +1,5 @@
+- Adding support for older versions of Jupyter Notebook (<4.2.0) (in progress)  
+- Adding support for data frames  
 - Adding support for other Languages (Julia, Lua, etc)  
 - Autocompletion from Jupyter  
 - And more  
